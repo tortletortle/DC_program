@@ -1,0 +1,15 @@
+# build output
+build/
+build-*/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# toolchain (downloaded locally, not committed)
+toolchain/
+
+# keep SDK? it's a vendored dependency; adjust if desired
+# sdk/
