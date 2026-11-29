@@ -1,4 +1,4 @@
-# build output
+# project build output
 build/
 build-*/
 *.o
@@ -8,8 +8,8 @@ build-*/
 *.map
 *.lst
 
+# vendored WCH SDK: mirror upstream as-is (keep shipped binaries/assets)
+!/sdk/**
+
 # toolchain (downloaded locally, not committed)
 toolchain/
-
-# keep SDK? it's a vendored dependency; adjust if desired
-# sdk/
